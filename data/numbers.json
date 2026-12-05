@@ -1,0 +1,1822 @@
+[
+  {
+    "id": 1,
+    "value": 1,
+    "kanji": "一",
+    "hiragana": "いち",
+    "romaji": "ichi"
+  },
+  {
+    "id": 2,
+    "value": 2,
+    "kanji": "二",
+    "hiragana": "に",
+    "romaji": "ni"
+  },
+  {
+    "id": 3,
+    "value": 3,
+    "kanji": "三",
+    "hiragana": "さん",
+    "romaji": "san"
+  },
+  {
+    "id": 4,
+    "value": 4,
+    "kanji": "四",
+    "hiragana": "よん",
+    "romaji": "yon"
+  },
+  {
+    "id": 5,
+    "value": 5,
+    "kanji": "五",
+    "hiragana": "ご",
+    "romaji": "go"
+  },
+  {
+    "id": 6,
+    "value": 6,
+    "kanji": "六",
+    "hiragana": "ろく",
+    "romaji": "roku"
+  },
+  {
+    "id": 7,
+    "value": 7,
+    "kanji": "七",
+    "hiragana": "なな",
+    "romaji": "nana"
+  },
+  {
+    "id": 8,
+    "value": 8,
+    "kanji": "八",
+    "hiragana": "はち",
+    "romaji": "hachi"
+  },
+  {
+    "id": 9,
+    "value": 9,
+    "kanji": "九",
+    "hiragana": "きゅう",
+    "romaji": "kyuu"
+  },
+  {
+    "id": 10,
+    "value": 10,
+    "kanji": "十",
+    "hiragana": "じゅう",
+    "romaji": "juu"
+  },
+  {
+    "id": 11,
+    "value": 11,
+    "kanji": "十一",
+    "hiragana": "じゅういち",
+    "romaji": "juu ichi"
+  },
+  {
+    "id": 12,
+    "value": 12,
+    "kanji": "十二",
+    "hiragana": "じゅうに",
+    "romaji": "juu ni"
+  },
+  {
+    "id": 13,
+    "value": 13,
+    "kanji": "十三",
+    "hiragana": "じゅうさん",
+    "romaji": "juu san"
+  },
+  {
+    "id": 14,
+    "value": 14,
+    "kanji": "十四",
+    "hiragana": "じゅうよん",
+    "romaji": "juu yon"
+  },
+  {
+    "id": 15,
+    "value": 15,
+    "kanji": "十五",
+    "hiragana": "じゅうご",
+    "romaji": "juu go"
+  },
+  {
+    "id": 16,
+    "value": 16,
+    "kanji": "十六",
+    "hiragana": "じゅうろく",
+    "romaji": "juu roku"
+  },
+  {
+    "id": 17,
+    "value": 17,
+    "kanji": "十七",
+    "hiragana": "じゅうなな",
+    "romaji": "juu nana"
+  },
+  {
+    "id": 18,
+    "value": 18,
+    "kanji": "十八",
+    "hiragana": "じゅうはち",
+    "romaji": "juu hachi"
+  },
+  {
+    "id": 19,
+    "value": 19,
+    "kanji": "十九",
+    "hiragana": "じゅうきゅう",
+    "romaji": "juu kyuu"
+  },
+  {
+    "id": 20,
+    "value": 20,
+    "kanji": "二十",
+    "hiragana": "にじゅう",
+    "romaji": "nijuu"
+  },
+  {
+    "id": 21,
+    "value": 21,
+    "kanji": "二十一",
+    "hiragana": "にじゅういち",
+    "romaji": "nijuu ichi"
+  },
+  {
+    "id": 22,
+    "value": 22,
+    "kanji": "二十二",
+    "hiragana": "にじゅうに",
+    "romaji": "nijuu ni"
+  },
+  {
+    "id": 23,
+    "value": 23,
+    "kanji": "二十三",
+    "hiragana": "にじゅうさん",
+    "romaji": "nijuu san"
+  },
+  {
+    "id": 24,
+    "value": 24,
+    "kanji": "二十四",
+    "hiragana": "にじゅうよん",
+    "romaji": "nijuu yon"
+  },
+  {
+    "id": 25,
+    "value": 25,
+    "kanji": "二十五",
+    "hiragana": "にじゅうご",
+    "romaji": "nijuu go"
+  },
+  {
+    "id": 26,
+    "value": 26,
+    "kanji": "二十六",
+    "hiragana": "にじゅうろく",
+    "romaji": "nijuu roku"
+  },
+  {
+    "id": 27,
+    "value": 27,
+    "kanji": "二十七",
+    "hiragana": "にじゅうなな",
+    "romaji": "nijuu nana"
+  },
+  {
+    "id": 28,
+    "value": 28,
+    "kanji": "二十八",
+    "hiragana": "にじゅうはち",
+    "romaji": "nijuu hachi"
+  },
+  {
+    "id": 29,
+    "value": 29,
+    "kanji": "二十九",
+    "hiragana": "にじゅうきゅう",
+    "romaji": "nijuu kyuu"
+  },
+  {
+    "id": 30,
+    "value": 30,
+    "kanji": "三十",
+    "hiragana": "さんじゅう",
+    "romaji": "sanjuu"
+  },
+  {
+    "id": 31,
+    "value": 31,
+    "kanji": "三十一",
+    "hiragana": "さんじゅういち",
+    "romaji": "sanjuu ichi"
+  },
+  {
+    "id": 32,
+    "value": 32,
+    "kanji": "三十二",
+    "hiragana": "さんじゅうに",
+    "romaji": "sanjuu ni"
+  },
+  {
+    "id": 33,
+    "value": 33,
+    "kanji": "三十三",
+    "hiragana": "さんじゅうさん",
+    "romaji": "sanjuu san"
+  },
+  {
+    "id": 34,
+    "value": 34,
+    "kanji": "三十四",
+    "hiragana": "さんじゅうよん",
+    "romaji": "sanjuu yon"
+  },
+  {
+    "id": 35,
+    "value": 35,
+    "kanji": "三十五",
+    "hiragana": "さんじゅうご",
+    "romaji": "sanjuu go"
+  },
+  {
+    "id": 36,
+    "value": 36,
+    "kanji": "三十六",
+    "hiragana": "さんじゅうろく",
+    "romaji": "sanjuu roku"
+  },
+  {
+    "id": 37,
+    "value": 37,
+    "kanji": "三十七",
+    "hiragana": "さんじゅうなな",
+    "romaji": "sanjuu nana"
+  },
+  {
+    "id": 38,
+    "value": 38,
+    "kanji": "三十八",
+    "hiragana": "さんじゅうはち",
+    "romaji": "sanjuu hachi"
+  },
+  {
+    "id": 39,
+    "value": 39,
+    "kanji": "三十九",
+    "hiragana": "さんじゅうきゅう",
+    "romaji": "sanjuu kyuu"
+  },
+  {
+    "id": 40,
+    "value": 40,
+    "kanji": "四十",
+    "hiragana": "よんじゅう",
+    "romaji": "yonjuu"
+  },
+  {
+    "id": 41,
+    "value": 41,
+    "kanji": "四十一",
+    "hiragana": "よんじゅういち",
+    "romaji": "yonjuu ichi"
+  },
+  {
+    "id": 42,
+    "value": 42,
+    "kanji": "四十二",
+    "hiragana": "よんじゅうに",
+    "romaji": "yonjuu ni"
+  },
+  {
+    "id": 43,
+    "value": 43,
+    "kanji": "四十三",
+    "hiragana": "よんじゅうさん",
+    "romaji": "yonjuu san"
+  },
+  {
+    "id": 44,
+    "value": 44,
+    "kanji": "四十四",
+    "hiragana": "よんじゅうよん",
+    "romaji": "yonjuu yon"
+  },
+  {
+    "id": 45,
+    "value": 45,
+    "kanji": "四十五",
+    "hiragana": "よんじゅうご",
+    "romaji": "yonjuu go"
+  },
+  {
+    "id": 46,
+    "value": 46,
+    "kanji": "四十六",
+    "hiragana": "よんじゅうろく",
+    "romaji": "yonjuu roku"
+  },
+  {
+    "id": 47,
+    "value": 47,
+    "kanji": "四十七",
+    "hiragana": "よんじゅうなな",
+    "romaji": "yonjuu nana"
+  },
+  {
+    "id": 48,
+    "value": 48,
+    "kanji": "四十八",
+    "hiragana": "よんじゅうはち",
+    "romaji": "yonjuu hachi"
+  },
+  {
+    "id": 49,
+    "value": 49,
+    "kanji": "四十九",
+    "hiragana": "よんじゅうきゅう",
+    "romaji": "yonjuu kyuu"
+  },
+  {
+    "id": 50,
+    "value": 50,
+    "kanji": "五十",
+    "hiragana": "ごじゅう",
+    "romaji": "gojuu"
+  },
+  {
+    "id": 51,
+    "value": 51,
+    "kanji": "五十一",
+    "hiragana": "ごじゅういち",
+    "romaji": "gojuu ichi"
+  },
+  {
+    "id": 52,
+    "value": 52,
+    "kanji": "五十二",
+    "hiragana": "ごじゅうに",
+    "romaji": "gojuu ni"
+  },
+  {
+    "id": 53,
+    "value": 53,
+    "kanji": "五十三",
+    "hiragana": "ごじゅうさん",
+    "romaji": "gojuu san"
+  },
+  {
+    "id": 54,
+    "value": 54,
+    "kanji": "五十四",
+    "hiragana": "ごじゅうよん",
+    "romaji": "gojuu yon"
+  },
+  {
+    "id": 55,
+    "value": 55,
+    "kanji": "五十五",
+    "hiragana": "ごじゅうご",
+    "romaji": "gojuu go"
+  },
+  {
+    "id": 56,
+    "value": 56,
+    "kanji": "五十六",
+    "hiragana": "ごじゅうろく",
+    "romaji": "gojuu roku"
+  },
+  {
+    "id": 57,
+    "value": 57,
+    "kanji": "五十七",
+    "hiragana": "ごじゅうなな",
+    "romaji": "gojuu nana"
+  },
+  {
+    "id": 58,
+    "value": 58,
+    "kanji": "五十八",
+    "hiragana": "ごじゅうはち",
+    "romaji": "gojuu hachi"
+  },
+  {
+    "id": 59,
+    "value": 59,
+    "kanji": "五十九",
+    "hiragana": "ごじゅうきゅう",
+    "romaji": "gojuu kyuu"
+  },
+  {
+    "id": 60,
+    "value": 60,
+    "kanji": "六十",
+    "hiragana": "ろくじゅう",
+    "romaji": "rokujuu"
+  },
+  {
+    "id": 61,
+    "value": 61,
+    "kanji": "六十一",
+    "hiragana": "ろくじゅういち",
+    "romaji": "rokujuu ichi"
+  },
+  {
+    "id": 62,
+    "value": 62,
+    "kanji": "六十二",
+    "hiragana": "ろくじゅうに",
+    "romaji": "rokujuu ni"
+  },
+  {
+    "id": 63,
+    "value": 63,
+    "kanji": "六十三",
+    "hiragana": "ろくじゅうさん",
+    "romaji": "rokujuu san"
+  },
+  {
+    "id": 64,
+    "value": 64,
+    "kanji": "六十四",
+    "hiragana": "ろくじゅうよん",
+    "romaji": "rokujuu yon"
+  },
+  {
+    "id": 65,
+    "value": 65,
+    "kanji": "六十五",
+    "hiragana": "ろくじゅうご",
+    "romaji": "rokujuu go"
+  },
+  {
+    "id": 66,
+    "value": 66,
+    "kanji": "六十六",
+    "hiragana": "ろくじゅうろく",
+    "romaji": "rokujuu roku"
+  },
+  {
+    "id": 67,
+    "value": 67,
+    "kanji": "六十七",
+    "hiragana": "ろくじゅうなな",
+    "romaji": "rokujuu nana"
+  },
+  {
+    "id": 68,
+    "value": 68,
+    "kanji": "六十八",
+    "hiragana": "ろくじゅうはち",
+    "romaji": "rokujuu hachi"
+  },
+  {
+    "id": 69,
+    "value": 69,
+    "kanji": "六十九",
+    "hiragana": "ろくじゅうきゅう",
+    "romaji": "rokujuu kyuu"
+  },
+  {
+    "id": 70,
+    "value": 70,
+    "kanji": "七十",
+    "hiragana": "ななじゅう",
+    "romaji": "nanajuu"
+  },
+  {
+    "id": 71,
+    "value": 71,
+    "kanji": "七十一",
+    "hiragana": "ななじゅういち",
+    "romaji": "nanajuu ichi"
+  },
+  {
+    "id": 72,
+    "value": 72,
+    "kanji": "七十二",
+    "hiragana": "ななじゅうに",
+    "romaji": "nanajuu ni"
+  },
+  {
+    "id": 73,
+    "value": 73,
+    "kanji": "七十三",
+    "hiragana": "ななじゅうさん",
+    "romaji": "nanajuu san"
+  },
+  {
+    "id": 74,
+    "value": 74,
+    "kanji": "七十四",
+    "hiragana": "ななじゅうよん",
+    "romaji": "nanajuu yon"
+  },
+  {
+    "id": 75,
+    "value": 75,
+    "kanji": "七十五",
+    "hiragana": "ななじゅうご",
+    "romaji": "nanajuu go"
+  },
+  {
+    "id": 76,
+    "value": 76,
+    "kanji": "七十六",
+    "hiragana": "ななじゅうろく",
+    "romaji": "nanajuu roku"
+  },
+  {
+    "id": 77,
+    "value": 77,
+    "kanji": "七十七",
+    "hiragana": "ななじゅうなな",
+    "romaji": "nanajuu nana"
+  },
+  {
+    "id": 78,
+    "value": 78,
+    "kanji": "七十八",
+    "hiragana": "ななじゅうはち",
+    "romaji": "nanajuu hachi"
+  },
+  {
+    "id": 79,
+    "value": 79,
+    "kanji": "七十九",
+    "hiragana": "ななじゅうきゅう",
+    "romaji": "nanajuu kyuu"
+  },
+  {
+    "id": 80,
+    "value": 80,
+    "kanji": "八十",
+    "hiragana": "はちじゅう",
+    "romaji": "hachijuu"
+  },
+  {
+    "id": 81,
+    "value": 81,
+    "kanji": "八十一",
+    "hiragana": "はちじゅういち",
+    "romaji": "hachijuu ichi"
+  },
+  {
+    "id": 82,
+    "value": 82,
+    "kanji": "八十二",
+    "hiragana": "はちじゅうに",
+    "romaji": "hachijuu ni"
+  },
+  {
+    "id": 83,
+    "value": 83,
+    "kanji": "八十三",
+    "hiragana": "はちじゅうさん",
+    "romaji": "hachijuu san"
+  },
+  {
+    "id": 84,
+    "value": 84,
+    "kanji": "八十四",
+    "hiragana": "はちじゅうよん",
+    "romaji": "hachijuu yon"
+  },
+  {
+    "id": 85,
+    "value": 85,
+    "kanji": "八十五",
+    "hiragana": "はちじゅうご",
+    "romaji": "hachijuu go"
+  },
+  {
+    "id": 86,
+    "value": 86,
+    "kanji": "八十六",
+    "hiragana": "はちじゅうろく",
+    "romaji": "hachijuu roku"
+  },
+  {
+    "id": 87,
+    "value": 87,
+    "kanji": "八十七",
+    "hiragana": "はちじゅうなな",
+    "romaji": "hachijuu nana"
+  },
+  {
+    "id": 88,
+    "value": 88,
+    "kanji": "八十八",
+    "hiragana": "はちじゅうはち",
+    "romaji": "hachijuu hachi"
+  },
+  {
+    "id": 89,
+    "value": 89,
+    "kanji": "八十九",
+    "hiragana": "はちじゅうきゅう",
+    "romaji": "hachijuu kyuu"
+  },
+  {
+    "id": 90,
+    "value": 90,
+    "kanji": "九十",
+    "hiragana": "きゅうじゅう",
+    "romaji": "kyuujuu"
+  },
+  {
+    "id": 91,
+    "value": 91,
+    "kanji": "九十一",
+    "hiragana": "きゅうじゅういち",
+    "romaji": "kyuujuu ichi"
+  },
+  {
+    "id": 92,
+    "value": 92,
+    "kanji": "九十二",
+    "hiragana": "きゅうじゅうに",
+    "romaji": "kyuujuu ni"
+  },
+  {
+    "id": 93,
+    "value": 93,
+    "kanji": "九十三",
+    "hiragana": "きゅうじゅうさん",
+    "romaji": "kyuujuu san"
+  },
+  {
+    "id": 94,
+    "value": 94,
+    "kanji": "九十四",
+    "hiragana": "きゅうじゅうよん",
+    "romaji": "kyuujuu yon"
+  },
+  {
+    "id": 95,
+    "value": 95,
+    "kanji": "九十五",
+    "hiragana": "きゅうじゅうご",
+    "romaji": "kyuujuu go"
+  },
+  {
+    "id": 96,
+    "value": 96,
+    "kanji": "九十六",
+    "hiragana": "きゅうじゅうろく",
+    "romaji": "kyuujuu roku"
+  },
+  {
+    "id": 97,
+    "value": 97,
+    "kanji": "九十七",
+    "hiragana": "きゅうじゅうなな",
+    "romaji": "kyuujuu nana"
+  },
+  {
+    "id": 98,
+    "value": 98,
+    "kanji": "九十八",
+    "hiragana": "きゅうじゅうはち",
+    "romaji": "kyuujuu hachi"
+  },
+  {
+    "id": 99,
+    "value": 99,
+    "kanji": "九十九",
+    "hiragana": "きゅうじゅうきゅう",
+    "romaji": "kyuujuu kyuu"
+  },
+  {
+    "id": 100,
+    "value": 100,
+    "kanji": "百",
+    "hiragana": "ひゃく",
+    "romaji": "hyaku"
+  },
+  {
+    "id": 101,
+    "value": 101,
+    "kanji": "百一",
+    "hiragana": "ひゃくいち",
+    "romaji": "hyaku ichi"
+  },
+  {
+    "id": 102,
+    "value": 102,
+    "kanji": "百二",
+    "hiragana": "ひゃくに",
+    "romaji": "hyaku ni"
+  },
+  {
+    "id": 103,
+    "value": 103,
+    "kanji": "百三",
+    "hiragana": "ひゃくさん",
+    "romaji": "hyaku san"
+  },
+  {
+    "id": 104,
+    "value": 104,
+    "kanji": "百四",
+    "hiragana": "ひゃくよん",
+    "romaji": "hyaku yon"
+  },
+  {
+    "id": 105,
+    "value": 105,
+    "kanji": "百五",
+    "hiragana": "ひゃくご",
+    "romaji": "hyaku go"
+  },
+  {
+    "id": 106,
+    "value": 106,
+    "kanji": "百六",
+    "hiragana": "ひゃくろく",
+    "romaji": "hyaku roku"
+  },
+  {
+    "id": 107,
+    "value": 107,
+    "kanji": "百七",
+    "hiragana": "ひゃくなな",
+    "romaji": "hyaku nana"
+  },
+  {
+    "id": 108,
+    "value": 108,
+    "kanji": "百八",
+    "hiragana": "ひゃくはち",
+    "romaji": "hyaku hachi"
+  },
+  {
+    "id": 109,
+    "value": 109,
+    "kanji": "百九",
+    "hiragana": "ひゃくきゅう",
+    "romaji": "hyaku kyuu"
+  },
+  {
+    "id": 110,
+    "value": 110,
+    "kanji": "百十",
+    "hiragana": "ひゃくじゅう",
+    "romaji": "hyaku juu"
+  },
+  {
+    "id": 111,
+    "value": 111,
+    "kanji": "百十一",
+    "hiragana": "ひゃくじゅういち",
+    "romaji": "hyaku juu ichi"
+  },
+  {
+    "id": 112,
+    "value": 112,
+    "kanji": "百十二",
+    "hiragana": "ひゃくじゅうに",
+    "romaji": "hyaku juu ni"
+  },
+  {
+    "id": 113,
+    "value": 113,
+    "kanji": "百十三",
+    "hiragana": "ひゃくじゅうさん",
+    "romaji": "hyaku juu san"
+  },
+  {
+    "id": 114,
+    "value": 114,
+    "kanji": "百十四",
+    "hiragana": "ひゃくじゅうよん",
+    "romaji": "hyaku juu yon"
+  },
+  {
+    "id": 115,
+    "value": 115,
+    "kanji": "百十五",
+    "hiragana": "ひゃくじゅうご",
+    "romaji": "hyaku juu go"
+  },
+  {
+    "id": 116,
+    "value": 116,
+    "kanji": "百十六",
+    "hiragana": "ひゃくじゅうろく",
+    "romaji": "hyaku juu roku"
+  },
+  {
+    "id": 117,
+    "value": 117,
+    "kanji": "百十七",
+    "hiragana": "ひゃくじゅうなな",
+    "romaji": "hyaku juu nana"
+  },
+  {
+    "id": 118,
+    "value": 118,
+    "kanji": "百十八",
+    "hiragana": "ひゃくじゅうはち",
+    "romaji": "hyaku juu hachi"
+  },
+  {
+    "id": 119,
+    "value": 119,
+    "kanji": "百十九",
+    "hiragana": "ひゃくじゅうきゅう",
+    "romaji": "hyaku juu kyuu"
+  },
+  {
+    "id": 120,
+    "value": 120,
+    "kanji": "百二十",
+    "hiragana": "ひゃくにじゅう",
+    "romaji": "hyaku nijuu"
+  },
+  {
+    "id": 121,
+    "value": 121,
+    "kanji": "百二十一",
+    "hiragana": "ひゃくにじゅういち",
+    "romaji": "hyaku nijuu ichi"
+  },
+  {
+    "id": 122,
+    "value": 122,
+    "kanji": "百二十二",
+    "hiragana": "ひゃくにじゅうに",
+    "romaji": "hyaku nijuu ni"
+  },
+  {
+    "id": 123,
+    "value": 123,
+    "kanji": "百二十三",
+    "hiragana": "ひゃくにじゅうさん",
+    "romaji": "hyaku nijuu san"
+  },
+  {
+    "id": 124,
+    "value": 124,
+    "kanji": "百二十四",
+    "hiragana": "ひゃくにじゅうよん",
+    "romaji": "hyaku nijuu yon"
+  },
+  {
+    "id": 125,
+    "value": 125,
+    "kanji": "百二十五",
+    "hiragana": "ひゃくにじゅうご",
+    "romaji": "hyaku nijuu go"
+  },
+  {
+    "id": 126,
+    "value": 126,
+    "kanji": "百二十六",
+    "hiragana": "ひゃくにじゅうろく",
+    "romaji": "hyaku nijuu roku"
+  },
+  {
+    "id": 127,
+    "value": 127,
+    "kanji": "百二十七",
+    "hiragana": "ひゃくにじゅうなな",
+    "romaji": "hyaku nijuu nana"
+  },
+  {
+    "id": 128,
+    "value": 128,
+    "kanji": "百二十八",
+    "hiragana": "ひゃくにじゅうはち",
+    "romaji": "hyaku nijuu hachi"
+  },
+  {
+    "id": 129,
+    "value": 129,
+    "kanji": "百二十九",
+    "hiragana": "ひゃくにじゅうきゅう",
+    "romaji": "hyaku nijuu kyuu"
+  },
+  {
+    "id": 130,
+    "value": 130,
+    "kanji": "百三十",
+    "hiragana": "ひゃくさんじゅう",
+    "romaji": "hyaku sanjuu"
+  },
+  {
+    "id": 131,
+    "value": 131,
+    "kanji": "百三十一",
+    "hiragana": "ひゃくさんじゅういち",
+    "romaji": "hyaku sanjuu ichi"
+  },
+  {
+    "id": 132,
+    "value": 132,
+    "kanji": "百三十二",
+    "hiragana": "ひゃくさんじゅうに",
+    "romaji": "hyaku sanjuu ni"
+  },
+  {
+    "id": 133,
+    "value": 133,
+    "kanji": "百三十三",
+    "hiragana": "ひゃくさんじゅうさん",
+    "romaji": "hyaku sanjuu san"
+  },
+  {
+    "id": 134,
+    "value": 134,
+    "kanji": "百三十四",
+    "hiragana": "ひゃくさんじゅうよん",
+    "romaji": "hyaku sanjuu yon"
+  },
+  {
+    "id": 135,
+    "value": 135,
+    "kanji": "百三十五",
+    "hiragana": "ひゃくさんじゅうご",
+    "romaji": "hyaku sanjuu go"
+  },
+  {
+    "id": 136,
+    "value": 136,
+    "kanji": "百三十六",
+    "hiragana": "ひゃくさんじゅうろく",
+    "romaji": "hyaku sanjuu roku"
+  },
+  {
+    "id": 137,
+    "value": 137,
+    "kanji": "百三十七",
+    "hiragana": "ひゃくさんじゅうなな",
+    "romaji": "hyaku sanjuu nana"
+  },
+  {
+    "id": 138,
+    "value": 138,
+    "kanji": "百三十八",
+    "hiragana": "ひゃくさんじゅうはち",
+    "romaji": "hyaku sanjuu hachi"
+  },
+  {
+    "id": 139,
+    "value": 139,
+    "kanji": "百三十九",
+    "hiragana": "ひゃくさんじゅうきゅう",
+    "romaji": "hyaku sanjuu kyuu"
+  },
+  {
+    "id": 140,
+    "value": 140,
+    "kanji": "百四十",
+    "hiragana": "ひゃくよんじゅう",
+    "romaji": "hyaku yonjuu"
+  },
+  {
+    "id": 141,
+    "value": 141,
+    "kanji": "百四十一",
+    "hiragana": "ひゃくよんじゅういち",
+    "romaji": "hyaku yonjuu ichi"
+  },
+  {
+    "id": 142,
+    "value": 142,
+    "kanji": "百四十二",
+    "hiragana": "ひゃくよんじゅうに",
+    "romaji": "hyaku yonjuu ni"
+  },
+  {
+    "id": 143,
+    "value": 143,
+    "kanji": "百四十三",
+    "hiragana": "ひゃくよんじゅうさん",
+    "romaji": "hyaku yonjuu san"
+  },
+  {
+    "id": 144,
+    "value": 144,
+    "kanji": "百四十四",
+    "hiragana": "ひゃくよんじゅうよん",
+    "romaji": "hyaku yonjuu yon"
+  },
+  {
+    "id": 145,
+    "value": 145,
+    "kanji": "百四十五",
+    "hiragana": "ひゃくよんじゅうご",
+    "romaji": "hyaku yonjuu go"
+  },
+  {
+    "id": 146,
+    "value": 146,
+    "kanji": "百四十六",
+    "hiragana": "ひゃくよんじゅうろく",
+    "romaji": "hyaku yonjuu roku"
+  },
+  {
+    "id": 147,
+    "value": 147,
+    "kanji": "百四十七",
+    "hiragana": "ひゃくよんじゅうなな",
+    "romaji": "hyaku yonjuu nana"
+  },
+  {
+    "id": 148,
+    "value": 148,
+    "kanji": "百四十八",
+    "hiragana": "ひゃくよんじゅうはち",
+    "romaji": "hyaku yonjuu hachi"
+  },
+  {
+    "id": 149,
+    "value": 149,
+    "kanji": "百四十九",
+    "hiragana": "ひゃくよんじゅうきゅう",
+    "romaji": "hyaku yonjuu kyuu"
+  },
+  {
+    "id": 150,
+    "value": 150,
+    "kanji": "百五十",
+    "hiragana": "ひゃくごじゅう",
+    "romaji": "hyaku gojuu"
+  },
+  {
+    "id": 151,
+    "value": 151,
+    "kanji": "百五十一",
+    "hiragana": "ひゃくごじゅういち",
+    "romaji": "hyaku gojuu ichi"
+  },
+  {
+    "id": 152,
+    "value": 152,
+    "kanji": "百五十二",
+    "hiragana": "ひゃくごじゅうに",
+    "romaji": "hyaku gojuu ni"
+  },
+  {
+    "id": 153,
+    "value": 153,
+    "kanji": "百五十三",
+    "hiragana": "ひゃくごじゅうさん",
+    "romaji": "hyaku gojuu san"
+  },
+  {
+    "id": 154,
+    "value": 154,
+    "kanji": "百五十四",
+    "hiragana": "ひゃくごじゅうよん",
+    "romaji": "hyaku gojuu yon"
+  },
+  {
+    "id": 155,
+    "value": 155,
+    "kanji": "百五十五",
+    "hiragana": "ひゃくごじゅうご",
+    "romaji": "hyaku gojuu go"
+  },
+  {
+    "id": 156,
+    "value": 156,
+    "kanji": "百五十六",
+    "hiragana": "ひゃくごじゅうろく",
+    "romaji": "hyaku gojuu roku"
+  },
+  {
+    "id": 157,
+    "value": 157,
+    "kanji": "百五十七",
+    "hiragana": "ひゃくごじゅうなな",
+    "romaji": "hyaku gojuu nana"
+  },
+  {
+    "id": 158,
+    "value": 158,
+    "kanji": "百五十八",
+    "hiragana": "ひゃくごじゅうはち",
+    "romaji": "hyaku gojuu hachi"
+  },
+  {
+    "id": 159,
+    "value": 159,
+    "kanji": "百五十九",
+    "hiragana": "ひゃくごじゅうきゅう",
+    "romaji": "hyaku gojuu kyuu"
+  },
+  {
+    "id": 160,
+    "value": 160,
+    "kanji": "百六十",
+    "hiragana": "ひゃくろくじゅう",
+    "romaji": "hyaku rokujuu"
+  },
+  {
+    "id": 161,
+    "value": 161,
+    "kanji": "百六十一",
+    "hiragana": "ひゃくろくじゅういち",
+    "romaji": "hyaku rokujuu ichi"
+  },
+  {
+    "id": 162,
+    "value": 162,
+    "kanji": "百六十二",
+    "hiragana": "ひゃくろくじゅうに",
+    "romaji": "hyaku rokujuu ni"
+  },
+  {
+    "id": 163,
+    "value": 163,
+    "kanji": "百六十三",
+    "hiragana": "ひゃくろくじゅうさん",
+    "romaji": "hyaku rokujuu san"
+  },
+  {
+    "id": 164,
+    "value": 164,
+    "kanji": "百六十四",
+    "hiragana": "ひゃくろくじゅうよん",
+    "romaji": "hyaku rokujuu yon"
+  },
+  {
+    "id": 165,
+    "value": 165,
+    "kanji": "百六十五",
+    "hiragana": "ひゃくろくじゅうご",
+    "romaji": "hyaku rokujuu go"
+  },
+  {
+    "id": 166,
+    "value": 166,
+    "kanji": "百六十六",
+    "hiragana": "ひゃくろくじゅうろく",
+    "romaji": "hyaku rokujuu roku"
+  },
+  {
+    "id": 167,
+    "value": 167,
+    "kanji": "百六十七",
+    "hiragana": "ひゃくろくじゅうなな",
+    "romaji": "hyaku rokujuu nana"
+  },
+  {
+    "id": 168,
+    "value": 168,
+    "kanji": "百六十八",
+    "hiragana": "ひゃくろくじゅうはち",
+    "romaji": "hyaku rokujuu hachi"
+  },
+  {
+    "id": 169,
+    "value": 169,
+    "kanji": "百六十九",
+    "hiragana": "ひゃくろくじゅうきゅう",
+    "romaji": "hyaku rokujuu kyuu"
+  },
+  {
+    "id": 170,
+    "value": 170,
+    "kanji": "百七十",
+    "hiragana": "ひゃくななじゅう",
+    "romaji": "hyaku nanajuu"
+  },
+  {
+    "id": 171,
+    "value": 171,
+    "kanji": "百七十一",
+    "hiragana": "ひゃくななじゅういち",
+    "romaji": "hyaku nanajuu ichi"
+  },
+  {
+    "id": 172,
+    "value": 172,
+    "kanji": "百七十二",
+    "hiragana": "ひゃくななじゅうに",
+    "romaji": "hyaku nanajuu ni"
+  },
+  {
+    "id": 173,
+    "value": 173,
+    "kanji": "百七十三",
+    "hiragana": "ひゃくななじゅうさん",
+    "romaji": "hyaku nanajuu san"
+  },
+  {
+    "id": 174,
+    "value": 174,
+    "kanji": "百七十四",
+    "hiragana": "ひゃくななじゅうよん",
+    "romaji": "hyaku nanajuu yon"
+  },
+  {
+    "id": 175,
+    "value": 175,
+    "kanji": "百七十五",
+    "hiragana": "ひゃくななじゅうご",
+    "romaji": "hyaku nanajuu go"
+  },
+  {
+    "id": 176,
+    "value": 176,
+    "kanji": "百七十六",
+    "hiragana": "ひゃくななじゅうろく",
+    "romaji": "hyaku nanajuu roku"
+  },
+  {
+    "id": 177,
+    "value": 177,
+    "kanji": "百七十七",
+    "hiragana": "ひゃくななじゅうなな",
+    "romaji": "hyaku nanajuu nana"
+  },
+  {
+    "id": 178,
+    "value": 178,
+    "kanji": "百七十八",
+    "hiragana": "ひゃくななじゅうはち",
+    "romaji": "hyaku nanajuu hachi"
+  },
+  {
+    "id": 179,
+    "value": 179,
+    "kanji": "百七十九",
+    "hiragana": "ひゃくななじゅうきゅう",
+    "romaji": "hyaku nanajuu kyuu"
+  },
+  {
+    "id": 180,
+    "value": 180,
+    "kanji": "百八十",
+    "hiragana": "ひゃくはちじゅう",
+    "romaji": "hyaku hachijuu"
+  },
+  {
+    "id": 181,
+    "value": 181,
+    "kanji": "百八十一",
+    "hiragana": "ひゃくはちじゅういち",
+    "romaji": "hyaku hachijuu ichi"
+  },
+  {
+    "id": 182,
+    "value": 182,
+    "kanji": "百八十二",
+    "hiragana": "ひゃくはちじゅうに",
+    "romaji": "hyaku hachijuu ni"
+  },
+  {
+    "id": 183,
+    "value": 183,
+    "kanji": "百八十三",
+    "hiragana": "ひゃくはちじゅうさん",
+    "romaji": "hyaku hachijuu san"
+  },
+  {
+    "id": 184,
+    "value": 184,
+    "kanji": "百八十四",
+    "hiragana": "ひゃくはちじゅうよん",
+    "romaji": "hyaku hachijuu yon"
+  },
+  {
+    "id": 185,
+    "value": 185,
+    "kanji": "百八十五",
+    "hiragana": "ひゃくはちじゅうご",
+    "romaji": "hyaku hachijuu go"
+  },
+  {
+    "id": 186,
+    "value": 186,
+    "kanji": "百八十六",
+    "hiragana": "ひゃくはちじゅうろく",
+    "romaji": "hyaku hachijuu roku"
+  },
+  {
+    "id": 187,
+    "value": 187,
+    "kanji": "百八十七",
+    "hiragana": "ひゃくはちじゅうなな",
+    "romaji": "hyaku hachijuu nana"
+  },
+  {
+    "id": 188,
+    "value": 188,
+    "kanji": "百八十八",
+    "hiragana": "ひゃくはちじゅうはち",
+    "romaji": "hyaku hachijuu hachi"
+  },
+  {
+    "id": 189,
+    "value": 189,
+    "kanji": "百八十九",
+    "hiragana": "ひゃくはちじゅうきゅう",
+    "romaji": "hyaku hachijuu kyuu"
+  },
+  {
+    "id": 190,
+    "value": 190,
+    "kanji": "百九十",
+    "hiragana": "ひゃくきゅうじゅう",
+    "romaji": "hyaku kyuujuu"
+  },
+  {
+    "id": 191,
+    "value": 191,
+    "kanji": "百九十一",
+    "hiragana": "ひゃくきゅうじゅういち",
+    "romaji": "hyaku kyuujuu ichi"
+  },
+  {
+    "id": 192,
+    "value": 192,
+    "kanji": "百九十二",
+    "hiragana": "ひゃくきゅうじゅうに",
+    "romaji": "hyaku kyuujuu ni"
+  },
+  {
+    "id": 193,
+    "value": 193,
+    "kanji": "百九十三",
+    "hiragana": "ひゃくきゅうじゅうさん",
+    "romaji": "hyaku kyuujuu san"
+  },
+  {
+    "id": 194,
+    "value": 194,
+    "kanji": "百九十四",
+    "hiragana": "ひゃくきゅうじゅうよん",
+    "romaji": "hyaku kyuujuu yon"
+  },
+  {
+    "id": 195,
+    "value": 195,
+    "kanji": "百九十五",
+    "hiragana": "ひゃくきゅうじゅうご",
+    "romaji": "hyaku kyuujuu go"
+  },
+  {
+    "id": 196,
+    "value": 196,
+    "kanji": "百九十六",
+    "hiragana": "ひゃくきゅうじゅうろく",
+    "romaji": "hyaku kyuujuu roku"
+  },
+  {
+    "id": 197,
+    "value": 197,
+    "kanji": "百九十七",
+    "hiragana": "ひゃくきゅうじゅうなな",
+    "romaji": "hyaku kyuujuu nana"
+  },
+  {
+    "id": 198,
+    "value": 198,
+    "kanji": "百九十八",
+    "hiragana": "ひゃくきゅうじゅうはち",
+    "romaji": "hyaku kyuujuu hachi"
+  },
+  {
+    "id": 199,
+    "value": 199,
+    "kanji": "百九十九",
+    "hiragana": "ひゃくきゅうじゅうきゅう",
+    "romaji": "hyaku kyuujuu kyuu"
+  },
+  {
+    "id": 200,
+    "value": 200,
+    "kanji": "二百",
+    "hiragana": "にひゃく",
+    "romaji": "ni hyaku"
+  },
+  {
+    "id": 201,
+    "value": 201,
+    "kanji": "二百一",
+    "hiragana": "にひゃくいち",
+    "romaji": "ni hyaku ichi"
+  },
+  {
+    "id": 202,
+    "value": 202,
+    "kanji": "二百二",
+    "hiragana": "にひゃくに",
+    "romaji": "ni hyaku ni"
+  },
+  {
+    "id": 203,
+    "value": 203,
+    "kanji": "二百三",
+    "hiragana": "にひゃくさん",
+    "romaji": "ni hyaku san"
+  },
+  {
+    "id": 204,
+    "value": 204,
+    "kanji": "二百四",
+    "hiragana": "にひゃくよん",
+    "romaji": "ni hyaku yon"
+  },
+  {
+    "id": 205,
+    "value": 205,
+    "kanji": "二百五",
+    "hiragana": "にひゃくご",
+    "romaji": "ni hyaku go"
+  },
+  {
+    "id": 206,
+    "value": 206,
+    "kanji": "二百六",
+    "hiragana": "にひゃくろく",
+    "romaji": "ni hyaku roku"
+  },
+  {
+    "id": 207,
+    "value": 207,
+    "kanji": "二百七",
+    "hiragana": "にひゃくなな",
+    "romaji": "ni hyaku nana"
+  },
+  {
+    "id": 208,
+    "value": 208,
+    "kanji": "二百八",
+    "hiragana": "にひゃくはち",
+    "romaji": "ni hyaku hachi"
+  },
+  {
+    "id": 209,
+    "value": 209,
+    "kanji": "二百九",
+    "hiragana": "にひゃくきゅう",
+    "romaji": "ni hyaku kyuu"
+  },
+  {
+    "id": 210,
+    "value": 210,
+    "kanji": "二百十",
+    "hiragana": "にひゃくじゅう",
+    "romaji": "ni hyaku juu"
+  },
+  {
+    "id": 211,
+    "value": 211,
+    "kanji": "二百十一",
+    "hiragana": "にひゃくじゅういち",
+    "romaji": "ni hyaku juu ichi"
+  },
+  {
+    "id": 212,
+    "value": 212,
+    "kanji": "二百十二",
+    "hiragana": "にひゃくじゅうに",
+    "romaji": "ni hyaku juu ni"
+  },
+  {
+    "id": 213,
+    "value": 213,
+    "kanji": "二百十三",
+    "hiragana": "にひゃくじゅうさん",
+    "romaji": "ni hyaku juu san"
+  },
+  {
+    "id": 214,
+    "value": 214,
+    "kanji": "二百十四",
+    "hiragana": "にひゃくじゅうよん",
+    "romaji": "ni hyaku juu yon"
+  },
+  {
+    "id": 215,
+    "value": 215,
+    "kanji": "二百十五",
+    "hiragana": "にひゃくじゅうご",
+    "romaji": "ni hyaku juu go"
+  },
+  {
+    "id": 216,
+    "value": 216,
+    "kanji": "二百十六",
+    "hiragana": "にひゃくじゅうろく",
+    "romaji": "ni hyaku juu roku"
+  },
+  {
+    "id": 217,
+    "value": 217,
+    "kanji": "二百十七",
+    "hiragana": "にひゃくじゅうなな",
+    "romaji": "ni hyaku juu nana"
+  },
+  {
+    "id": 218,
+    "value": 218,
+    "kanji": "二百十八",
+    "hiragana": "にひゃくじゅうはち",
+    "romaji": "ni hyaku juu hachi"
+  },
+  {
+    "id": 219,
+    "value": 219,
+    "kanji": "二百十九",
+    "hiragana": "にひゃくじゅうきゅう",
+    "romaji": "ni hyaku juu kyuu"
+  },
+  {
+    "id": 220,
+    "value": 220,
+    "kanji": "二百二十",
+    "hiragana": "にひゃくにじゅう",
+    "romaji": "ni hyaku nijuu"
+  },
+  {
+    "id": 221,
+    "value": 221,
+    "kanji": "二百二十一",
+    "hiragana": "にひゃくにじゅういち",
+    "romaji": "ni hyaku nijuu ichi"
+  },
+  {
+    "id": 222,
+    "value": 222,
+    "kanji": "二百二十二",
+    "hiragana": "にひゃくにじゅうに",
+    "romaji": "ni hyaku nijuu ni"
+  },
+  {
+    "id": 223,
+    "value": 223,
+    "kanji": "二百二十三",
+    "hiragana": "にひゃくにじゅうさん",
+    "romaji": "ni hyaku nijuu san"
+  },
+  {
+    "id": 224,
+    "value": 224,
+    "kanji": "二百二十四",
+    "hiragana": "にひゃくにじゅうよん",
+    "romaji": "ni hyaku nijuu yon"
+  },
+  {
+    "id": 225,
+    "value": 225,
+    "kanji": "二百二十五",
+    "hiragana": "にひゃくにじゅうご",
+    "romaji": "ni hyaku nijuu go"
+  },
+  {
+    "id": 226,
+    "value": 226,
+    "kanji": "二百二十六",
+    "hiragana": "にひゃくにじゅうろく",
+    "romaji": "ni hyaku nijuu roku"
+  },
+  {
+    "id": 227,
+    "value": 227,
+    "kanji": "二百二十七",
+    "hiragana": "にひゃくにじゅうなな",
+    "romaji": "ni hyaku nijuu nana"
+  },
+  {
+    "id": 228,
+    "value": 228,
+    "kanji": "二百二十八",
+    "hiragana": "にひゃくにじゅうはち",
+    "romaji": "ni hyaku nijuu hachi"
+  },
+  {
+    "id": 229,
+    "value": 229,
+    "kanji": "二百二十九",
+    "hiragana": "にひゃくにじゅうきゅう",
+    "romaji": "ni hyaku nijuu kyuu"
+  },
+  {
+    "id": 230,
+    "value": 230,
+    "kanji": "二百三十",
+    "hiragana": "にひゃくさんじゅう",
+    "romaji": "ni hyaku sanjuu"
+  },
+  {
+    "id": 231,
+    "value": 231,
+    "kanji": "二百三十一",
+    "hiragana": "にひゃくさんじゅういち",
+    "romaji": "ni hyaku sanjuu ichi"
+  },
+  {
+    "id": 232,
+    "value": 232,
+    "kanji": "二百三十二",
+    "hiragana": "にひゃくさんじゅうに",
+    "romaji": "ni hyaku sanjuu ni"
+  },
+  {
+    "id": 233,
+    "value": 233,
+    "kanji": "二百三十三",
+    "hiragana": "にひゃくさんじゅうさん",
+    "romaji": "ni hyaku sanjuu san"
+  },
+  {
+    "id": 234,
+    "value": 234,
+    "kanji": "二百三十四",
+    "hiragana": "にひゃくさんじゅうよん",
+    "romaji": "ni hyaku sanjuu yon"
+  },
+  {
+    "id": 235,
+    "value": 235,
+    "kanji": "二百三十五",
+    "hiragana": "にひゃくさんじゅうご",
+    "romaji": "ni hyaku sanjuu go"
+  },
+  {
+    "id": 236,
+    "value": 236,
+    "kanji": "二百三十六",
+    "hiragana": "にひゃくさんじゅうろく",
+    "romaji": "ni hyaku sanjuu roku"
+  },
+  {
+    "id": 237,
+    "value": 237,
+    "kanji": "二百三十七",
+    "hiragana": "にひゃくさんじゅうなな",
+    "romaji": "ni hyaku sanjuu nana"
+  },
+  {
+    "id": 238,
+    "value": 238,
+    "kanji": "二百三十八",
+    "hiragana": "にひゃくさんじゅうはち",
+    "romaji": "ni hyaku sanjuu hachi"
+  },
+  {
+    "id": 239,
+    "value": 239,
+    "kanji": "二百三十九",
+    "hiragana": "にひゃくさんじゅうきゅう",
+    "romaji": "ni hyaku sanjuu kyuu"
+  },
+  {
+    "id": 240,
+    "value": 240,
+    "kanji": "二百四十",
+    "hiragana": "にひゃくよんじゅう",
+    "romaji": "ni hyaku yonjuu"
+  },
+  {
+    "id": 241,
+    "value": 241,
+    "kanji": "二百四十一",
+    "hiragana": "にひゃくよんじゅういち",
+    "romaji": "ni hyaku yonjuu ichi"
+  },
+  {
+    "id": 242,
+    "value": 242,
+    "kanji": "二百四十二",
+    "hiragana": "にひゃくよんじゅうに",
+    "romaji": "ni hyaku yonjuu ni"
+  },
+  {
+    "id": 243,
+    "value": 243,
+    "kanji": "二百四十三",
+    "hiragana": "にひゃくよんじゅうさん",
+    "romaji": "ni hyaku yonjuu san"
+  },
+  {
+    "id": 244,
+    "value": 244,
+    "kanji": "二百四十四",
+    "hiragana": "にひゃくよんじゅうよん",
+    "romaji": "ni hyaku yonjuu yon"
+  },
+  {
+    "id": 245,
+    "value": 245,
+    "kanji": "二百四十五",
+    "hiragana": "にひゃくよんじゅうご",
+    "romaji": "ni hyaku yonjuu go"
+  },
+  {
+    "id": 246,
+    "value": 246,
+    "kanji": "二百四十六",
+    "hiragana": "にひゃくよんじゅうろく",
+    "romaji": "ni hyaku yonjuu roku"
+  },
+  {
+    "id": 247,
+    "value": 247,
+    "kanji": "二百四十七",
+    "hiragana": "にひゃくよんじゅうなな",
+    "romaji": "ni hyaku yonjuu nana"
+  },
+  {
+    "id": 248,
+    "value": 248,
+    "kanji": "二百四十八",
+    "hiragana": "にひゃくよんじゅうはち",
+    "romaji": "ni hyaku yonjuu hachi"
+  },
+  {
+    "id": 249,
+    "value": 249,
+    "kanji": "二百四十九",
+    "hiragana": "にひゃくよんじゅうきゅう",
+    "romaji": "ni hyaku yonjuu kyuu"
+  },
+  {
+    "id": 250,
+    "value": 250,
+    "kanji": "二百五十",
+    "hiragana": "にひゃくごじゅう",
+    "romaji": "ni hyaku gojuu"
+  },
+  {
+    "id": 251,
+    "value": 251,
+    "kanji": "二百五十一",
+    "hiragana": "にひゃくごじゅういち",
+    "romaji": "ni hyaku gojuu ichi"
+  },
+  {
+    "id": 252,
+    "value": 252,
+    "kanji": "二百五十二",
+    "hiragana": "にひゃくごじゅうに",
+    "romaji": "ni hyaku gojuu ni"
+  },
+  {
+    "id": 253,
+    "value": 253,
+    "kanji": "二百五十三",
+    "hiragana": "にひゃくごじゅうさん",
+    "romaji": "ni hyaku gojuu san"
+  },
+  {
+    "id": 254,
+    "value": 254,
+    "kanji": "二百五十四",
+    "hiragana": "にひゃくごじゅうよん",
+    "romaji": "ni hyaku gojuu yon"
+  },
+  {
+    "id": 255,
+    "value": 255,
+    "kanji": "二百五十五",
+    "hiragana": "にひゃくごじゅうご",
+    "romaji": "ni hyaku gojuu go"
+  },
+  {
+    "id": 256,
+    "value": 256,
+    "kanji": "二百五十六",
+    "hiragana": "にひゃくごじゅうろく",
+    "romaji": "ni hyaku gojuu roku"
+  },
+  {
+    "id": 257,
+    "value": 257,
+    "kanji": "二百五十七",
+    "hiragana": "にひゃくごじゅうなな",
+    "romaji": "ni hyaku gojuu nana"
+  },
+  {
+    "id": 258,
+    "value": 258,
+    "kanji": "二百五十八",
+    "hiragana": "にひゃくごじゅうはち",
+    "romaji": "ni hyaku gojuu hachi"
+  },
+  {
+    "id": 259,
+    "value": 259,
+    "kanji": "二百五十九",
+    "hiragana": "にひゃくごじゅうきゅう",
+    "romaji": "ni hyaku gojuu kyuu"
+  },
+  {
+    "id": 260,
+    "value": 260,
+    "kanji": "二百六十",
+    "hiragana": "にひゃくろくじゅう",
+    "romaji": "ni hyaku rokujuu"
+  }
+]
